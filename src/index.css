@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Manrope", ui-sans-serif, system-ui;
+  --font-display: "Manrope", sans-serif;
+  
+  --radius-cards: 20px;
+  --radius-buttons: 14px;
+  --radius-inputs: 12px;
+
+  --color-primary: #F8FAFC;
+  --color-secondary: #3B82F6;
+  --color-accent: #F59E0B;
+  --color-dark: #070A13;
+  --color-success: #10B981;
+  --color-error: #EF4444;
+  --color-border-custom: #1E293B;
+}
+
+body {
+  font-family: var(--font-sans);
+  letter-spacing: 0.2px;
+  background-color: #070A13;
+  color: #94A3B8;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+/* ==========================================================================
+   Sophisticated Dark Theme Overrides & Luxury Accents
+   ========================================================================== */
+
+/* Overrides to map standard light classes into sophisticated dark mode */
+.bg-[#F8FAFC] {
+  background-color: #070A13 !important;
+}
+
+.bg-white {
+  background-color: #0F172A !important;
+  border-color: #1E293B !important;
+}
+
+.bg-white\/80 {
+  background-color: rgba(15, 23, 42, 0.85) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+}
+
+.bg-slate-50, .bg-slate-50\/50, .bg-slate-50\/40 {
+  background-color: #1E293B !important;
+}
+
+.border-slate-50, .border-slate-100, .border-slate-150, .border-slate-200 {
+  border-color: #1E293B !important;
+}
+
+/* Primary Button High-Contrast Styling */
+.bg-primary {
+  background-color: #2563EB !important;
+  color: #FFFFFF !important;
+}
+
+.hover\:bg-slate-800:hover {
+  background-color: #1D4ED8 !important;
+}
+
+/* Logo adjustments */
+.w-8.h-8.bg-primary {
+  background-color: #0F172A !important;
+}
+
+/* Typography Contrast Enhancements */
+.text-primary {
+  color: #FFFFFF !important;
+}
+
+.text-slate-700 {
+  color: #CBD5E1 !important;
+}
+
+.text-slate-600 {
+  color: #94A3B8 !important;
+}
+
+.text-slate-500 {
+  color: #64748B !important;
+}
+
+/* Custom glass effect helper */
+.glass {
+  background: rgba(15, 23, 42, 0.6) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.dark-glass {
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Hide scrollbar defaults */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

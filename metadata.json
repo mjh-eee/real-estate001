@@ -1,0 +1,6 @@
+{
+  "name": "EliteEstates Premium Real Estate Platform",
+  "description": "A world-class, premium, modern full-stack real estate SaaS platform featuring properties, listings, chat, subscription plans, user & admin dashboards, and an AI real estate assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
